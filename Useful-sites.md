@@ -1,0 +1,3 @@
+- https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html
+- https://github.com/kennethreitz/dj-database-url
+- https://stackoverflow.com/questions/5394331/how-to-setup-postgresql-database-in-django#5421511
